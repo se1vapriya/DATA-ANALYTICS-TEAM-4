@@ -1,0 +1,351 @@
+EmployeeID,Department,JobRole,Salary,Experience,JobSatisfaction,Overtime,ActualAttrition,AttritionProbability,RiskBand
+EMP069,IT,System Analyst,35600,2,1,No,Yes,0.9817,High
+EMP211,HR,Recruiter,25200,0,2,Yes,No,0.9803,High
+EMP084,IT,Software Engineer,27900,3,2,Yes,No,0.9778,High
+EMP214,Sales,Sales Executive,20000,1,4,Yes,No,0.9757,High
+EMP262,Marketing,Marketing Executive,36100,3,1,No,Yes,0.955,High
+EMP183,Marketing,Marketing Manager,29300,2,2,Yes,No,0.95,High
+EMP238,IT,System Analyst,37300,4,2,No,No,0.926,High
+EMP129,IT,System Analyst,25100,0,2,No,Yes,0.9258,High
+EMP258,Finance,Financial Analyst,36400,5,1,No,No,0.9104,High
+EMP144,Sales,Sales Manager,32400,1,3,Yes,No,0.9009,High
+EMP125,Sales,Sales Manager,20000,0,2,No,Yes,0.897,High
+EMP133,IT,Software Engineer,36700,2,3,No,No,0.8697,High
+EMP188,HR,HR Executive,36800,0,3,No,No,0.8692,High
+EMP039,Finance,Financial Analyst,35300,3,2,No,No,0.863,High
+EMP141,Marketing,Digital Marketing Analyst,20000,0,2,Yes,No,0.8625,High
+EMP172,IT,Data Analyst,32800,2,1,Yes,Yes,0.8617,High
+EMP194,Finance,Finance Executive,25300,1,1,No,Yes,0.8605,High
+EMP242,Marketing,Digital Marketing Analyst,53300,5,1,No,No,0.8574,High
+EMP210,IT,System Analyst,20000,0,1,No,Yes,0.8539,High
+EMP048,HR,HR Executive,44700,7,1,Yes,No,0.8487,High
+EMP177,Finance,Finance Executive,45700,3,4,Yes,No,0.8451,High
+EMP235,IT,Data Analyst,40100,2,3,No,No,0.8374,High
+EMP168,IT,Software Engineer,43600,2,3,No,Yes,0.8173,High
+EMP186,Finance,Finance Executive,36100,1,1,No,No,0.8173,High
+EMP143,HR,Recruiter,56700,9,2,Yes,No,0.817,High
+EMP295,IT,System Analyst,25000,0,3,Yes,No,0.8166,High
+EMP068,Operations,Process Analyst,32500,4,2,No,No,0.8161,High
+EMP256,HR,Recruiter,60600,6,2,Yes,No,0.8146,High
+EMP181,Sales,Sales Manager,22800,2,3,Yes,No,0.8056,High
+EMP176,IT,Software Engineer,47600,3,1,No,No,0.8054,High
+EMP091,IT,Software Engineer,44600,4,1,No,No,0.8032,High
+EMP307,HR,HR Executive,27200,1,4,No,No,0.8025,High
+EMP007,IT,Data Analyst,36900,6,3,Yes,No,0.7973,High
+EMP349,Sales,Business Development Executive,33100,3,2,Yes,No,0.7949,High
+EMP213,Finance,Financial Analyst,30800,3,3,Yes,No,0.7948,High
+EMP228,Sales,Sales Executive,34300,0,3,No,No,0.7877,High
+EMP090,HR,Recruiter,77100,11,3,Yes,No,0.7819,High
+EMP325,Marketing,Digital Marketing Analyst,24600,1,3,Yes,No,0.7807,High
+EMP140,Marketing,Marketing Executive,20000,1,1,No,Yes,0.7782,High
+EMP252,Sales,Sales Executive,35400,6,2,No,No,0.7746,High
+EMP014,IT,Data Analyst,20000,0,3,No,No,0.7657,High
+EMP270,Sales,Sales Executive,20000,2,5,No,No,0.7545,High
+EMP076,Operations,Process Analyst,20000,0,1,Yes,No,0.7533,High
+EMP109,Sales,Business Development Executive,38600,3,4,Yes,No,0.7456,High
+EMP318,IT,System Analyst,20000,1,4,Yes,Yes,0.7386,High
+EMP285,Finance,Financial Analyst,27700,1,3,Yes,Yes,0.7384,High
+EMP202,IT,Software Engineer,57400,10,1,No,No,0.7286,High
+EMP265,Operations,Process Analyst,37300,3,2,Yes,Yes,0.7259,High
+EMP187,Operations,Operations Manager,49900,6,1,No,No,0.7194,High
+EMP098,Sales,Business Development Executive,40600,3,4,No,No,0.6968,High
+EMP314,Marketing,Digital Marketing Analyst,45000,6,3,Yes,No,0.6907,High
+EMP029,Finance,Financial Analyst,32800,5,4,No,No,0.6904,High
+EMP316,Finance,Financial Analyst,44200,4,5,No,No,0.6847,High
+EMP124,IT,System Analyst,24500,2,1,No,No,0.6841,High
+EMP060,Sales,Sales Executive,20000,0,3,Yes,Yes,0.6805,High
+EMP067,IT,Software Engineer,62800,9,1,No,No,0.6639,High
+EMP167,Sales,Sales Manager,20000,0,4,Yes,Yes,0.6568,High
+EMP065,Sales,Business Development Executive,44000,2,4,Yes,No,0.6529,High
+EMP320,Sales,Business Development Executive,63100,6,5,Yes,No,0.6457,High
+EMP112,IT,System Analyst,20000,0,4,Yes,No,0.6451,High
+EMP263,IT,System Analyst,44300,4,1,No,Yes,0.645,High
+EMP139,Sales,Sales Manager,52100,7,1,No,No,0.6354,High
+EMP284,IT,Software Engineer,30500,4,2,No,No,0.6339,High
+EMP304,Finance,Finance Executive,32800,0,3,Yes,No,0.6327,High
+EMP266,Operations,Operations Manager,31800,3,1,No,No,0.6265,High
+EMP136,Sales,Sales Manager,48300,5,3,No,No,0.6249,High
+EMP017,Sales,Sales Manager,36100,4,2,Yes,No,0.6205,High
+EMP046,Finance,Financial Analyst,44200,7,2,Yes,No,0.6186,High
+EMP255,IT,System Analyst,20000,0,4,Yes,No,0.6169,High
+EMP254,Sales,Business Development Executive,21600,0,3,No,No,0.6129,High
+EMP222,Finance,Financial Analyst,30900,3,4,No,No,0.6109,High
+EMP024,Sales,Sales Executive,20000,2,3,Yes,No,0.6086,High
+EMP350,Finance,Finance Executive,45300,6,2,No,No,0.6071,High
+EMP251,Sales,Sales Manager,24900,0,3,No,No,0.5996,Medium
+EMP064,Sales,Business Development Executive,52000,6,2,No,Yes,0.5965,Medium
+EMP082,Finance,Finance Executive,38200,2,2,No,No,0.5935,Medium
+EMP018,HR,Recruiter,28200,1,5,Yes,No,0.5922,Medium
+EMP078,IT,System Analyst,37900,5,5,No,No,0.5848,Medium
+EMP310,Sales,Business Development Executive,49500,8,2,No,Yes,0.582,Medium
+EMP171,Finance,Finance Executive,20000,0,4,No,No,0.5807,Medium
+EMP232,HR,Recruiter,58700,10,4,No,No,0.5806,Medium
+EMP178,Sales,Business Development Executive,36900,2,4,Yes,No,0.5787,Medium
+EMP160,Operations,Operations Executive,20000,0,2,No,No,0.5764,Medium
+EMP113,Marketing,Marketing Executive,42800,5,2,No,No,0.574,Medium
+EMP173,HR,Recruiter,37400,0,4,Yes,Yes,0.5693,Medium
+EMP137,HR,HR Manager,52900,4,2,No,No,0.5661,Medium
+EMP086,Sales,Business Development Executive,73000,8,1,No,No,0.5585,Medium
+EMP282,Sales,Business Development Executive,54500,9,3,Yes,No,0.5557,Medium
+EMP319,IT,System Analyst,40200,4,3,Yes,Yes,0.5529,Medium
+EMP051,Marketing,Marketing Executive,20000,2,3,No,No,0.548,Medium
+EMP131,Sales,Sales Executive,42400,4,5,No,No,0.5459,Medium
+EMP243,Marketing,Marketing Manager,38400,2,4,No,Yes,0.5419,Medium
+EMP249,Marketing,Marketing Executive,29900,0,4,No,No,0.5411,Medium
+EMP292,IT,Data Analyst,57200,8,2,No,No,0.5411,Medium
+EMP341,HR,HR Manager,32300,7,4,Yes,No,0.5409,Medium
+EMP278,Finance,Accountant,23700,2,3,No,No,0.5403,Medium
+EMP340,IT,Software Engineer,56800,8,3,Yes,No,0.5398,Medium
+EMP083,Sales,Business Development Executive,41000,2,1,No,No,0.5379,Medium
+EMP236,Operations,Operations Executive,27500,3,2,No,No,0.5367,Medium
+EMP155,Marketing,Digital Marketing Analyst,20800,0,3,No,No,0.5348,Medium
+EMP199,Marketing,Marketing Manager,47700,3,4,No,No,0.5315,Medium
+EMP001,Sales,Sales Executive,84300,14,2,No,No,0.5311,Medium
+EMP298,IT,Data Analyst,56000,5,3,Yes,Yes,0.5289,Medium
+EMP006,IT,Software Engineer,34100,3,4,No,No,0.5287,Medium
+EMP335,IT,Data Analyst,37200,3,3,Yes,No,0.5276,Medium
+EMP159,Sales,Sales Executive,38200,2,5,No,No,0.5248,Medium
+EMP012,Marketing,Digital Marketing Analyst,36900,0,2,Yes,No,0.5247,Medium
+EMP191,IT,Data Analyst,41800,6,4,No,No,0.5232,Medium
+EMP313,IT,Data Analyst,50200,7,3,Yes,No,0.5232,Medium
+EMP066,HR,HR Executive,55600,4,3,Yes,No,0.523,Medium
+EMP225,Sales,Sales Manager,21000,2,4,No,No,0.5216,Medium
+EMP057,IT,System Analyst,60900,10,1,No,Yes,0.52,Medium
+EMP041,IT,Data Analyst,63700,9,3,No,No,0.5183,Medium
+EMP321,HR,HR Executive,61700,9,2,No,No,0.5162,Medium
+EMP075,Operations,Operations Manager,20000,1,4,No,No,0.5158,Medium
+EMP062,Sales,Business Development Executive,33900,4,3,No,No,0.5119,Medium
+EMP044,Marketing,Marketing Executive,47400,6,3,No,No,0.5112,Medium
+EMP047,Sales,Sales Manager,22100,1,3,No,No,0.5104,Medium
+EMP336,IT,Data Analyst,44200,2,2,No,No,0.5085,Medium
+EMP283,Sales,Business Development Executive,48700,7,3,Yes,No,0.5009,Medium
+EMP020,Sales,Sales Executive,53500,7,4,No,No,0.4997,Medium
+EMP175,Finance,Finance Executive,74100,7,2,No,No,0.4974,Medium
+EMP246,Marketing,Marketing Manager,36200,2,1,No,No,0.4938,Medium
+EMP135,Marketing,Marketing Manager,43000,3,4,No,No,0.4898,Medium
+EMP111,Sales,Sales Executive,30600,0,4,No,No,0.4842,Medium
+EMP200,Operations,Operations Executive,27800,0,2,No,No,0.4821,Medium
+EMP108,Operations,Operations Manager,23700,1,3,Yes,No,0.4818,Medium
+EMP342,HR,Recruiter,29400,3,5,No,No,0.4814,Medium
+EMP241,Marketing,Digital Marketing Analyst,33800,8,2,No,No,0.4707,Medium
+EMP289,Sales,Sales Executive,46100,6,3,No,No,0.4692,Medium
+EMP264,HR,Recruiter,69400,9,3,Yes,No,0.4592,Medium
+EMP201,Finance,Finance Executive,20000,0,5,No,No,0.4586,Medium
+EMP104,HR,HR Executive,20000,2,3,No,No,0.4518,Medium
+EMP330,Sales,Sales Executive,38800,3,5,Yes,Yes,0.4505,Medium
+EMP016,IT,System Analyst,55000,8,1,Yes,Yes,0.4476,Medium
+EMP021,Finance,Financial Analyst,39900,3,3,Yes,Yes,0.4407,Medium
+EMP153,IT,Data Analyst,59200,10,2,No,No,0.4345,Medium
+EMP115,Finance,Accountant,51000,7,2,No,No,0.4296,Medium
+EMP134,Sales,Business Development Executive,62900,13,2,No,No,0.4195,Medium
+EMP302,HR,HR Executive,28800,3,4,No,No,0.4184,Medium
+EMP192,Marketing,Marketing Manager,30300,6,3,No,No,0.4146,Medium
+EMP009,Finance,Accountant,50800,3,3,Yes,No,0.4137,Medium
+EMP027,IT,Software Engineer,44300,8,1,Yes,No,0.4123,Medium
+EMP049,HR,HR Executive,60800,9,4,No,No,0.4095,Medium
+EMP227,Marketing,Digital Marketing Analyst,34200,1,5,No,No,0.4012,Medium
+EMP198,Marketing,Marketing Executive,63000,5,5,No,No,0.4008,Medium
+EMP294,Sales,Business Development Executive,71900,4,3,No,Yes,0.4007,Medium
+EMP126,Sales,Business Development Executive,68400,9,3,No,No,0.3941,Medium
+EMP085,Sales,Sales Executive,21300,3,4,Yes,No,0.3928,Medium
+EMP142,Sales,Sales Executive,58500,10,1,Yes,No,0.3928,Medium
+EMP073,IT,System Analyst,40800,5,3,No,No,0.3895,Medium
+EMP019,Sales,Business Development Executive,41600,4,2,Yes,No,0.3832,Medium
+EMP174,Sales,Business Development Executive,87100,10,1,No,No,0.3807,Medium
+EMP043,IT,System Analyst,74500,9,3,No,No,0.3803,Medium
+EMP099,IT,System Analyst,54400,6,5,Yes,No,0.3712,Medium
+EMP015,IT,Software Engineer,47400,7,4,No,No,0.3685,Medium
+EMP195,Sales,Business Development Executive,73100,8,4,Yes,No,0.3524,Medium
+EMP100,IT,Software Engineer,50700,4,4,No,No,0.3446,Medium
+EMP268,Operations,Operations Manager,49900,6,3,No,No,0.3437,Medium
+EMP054,Marketing,Marketing Manager,20000,0,5,No,No,0.3427,Medium
+EMP164,HR,HR Executive,67300,8,3,No,No,0.3408,Medium
+EMP203,IT,System Analyst,67800,11,3,Yes,No,0.3392,Medium
+EMP209,IT,Data Analyst,32400,2,4,No,No,0.3359,Medium
+EMP190,Sales,Business Development Executive,42600,5,4,No,No,0.3355,Medium
+EMP327,HR,Recruiter,51900,4,5,No,No,0.3341,Medium
+EMP152,Sales,Business Development Executive,71600,11,4,No,No,0.3314,Medium
+EMP296,HR,HR Manager,23500,2,5,No,No,0.3285,Medium
+EMP119,Marketing,Marketing Executive,28600,0,5,No,No,0.3265,Medium
+EMP346,Finance,Accountant,71000,12,4,Yes,No,0.3255,Medium
+EMP121,Operations,Operations Manager,23800,0,4,No,No,0.3152,Medium
+EMP106,Sales,Sales Executive,42500,7,4,No,No,0.3149,Medium
+EMP328,Finance,Accountant,83900,8,2,Yes,No,0.3146,Medium
+EMP169,IT,Data Analyst,52500,8,4,No,No,0.3145,Medium
+EMP193,Marketing,Digital Marketing Analyst,52700,7,4,Yes,No,0.3108,Medium
+EMP223,IT,Software Engineer,70000,12,3,No,No,0.3062,Medium
+EMP216,Sales,Sales Executive,20000,0,4,No,No,0.294,Low
+EMP337,Operations,Process Analyst,20000,0,4,Yes,No,0.2922,Low
+EMP087,Operations,Operations Manager,27800,2,4,No,No,0.2911,Low
+EMP162,Finance,Accountant,63000,10,3,Yes,No,0.2906,Low
+EMP080,IT,System Analyst,85900,13,4,Yes,No,0.2905,Low
+EMP050,IT,Data Analyst,57100,4,5,Yes,No,0.2858,Low
+EMP035,Marketing,Marketing Manager,66000,11,2,No,No,0.2857,Low
+EMP158,Operations,Process Analyst,20000,0,4,Yes,No,0.2832,Low
+EMP221,Finance,Accountant,56600,4,3,No,No,0.2817,Low
+EMP317,Sales,Business Development Executive,83100,9,5,Yes,No,0.2807,Low
+EMP179,Marketing,Marketing Manager,61300,7,2,Yes,No,0.2755,Low
+EMP269,Sales,Business Development Executive,56300,10,3,No,No,0.2741,Low
+EMP240,IT,Data Analyst,28000,3,3,No,No,0.2727,Low
+EMP005,IT,Software Engineer,30600,4,4,Yes,No,0.2699,Low
+EMP023,Sales,Sales Manager,58500,6,4,Yes,No,0.2679,Low
+EMP323,Finance,Finance Executive,69900,13,2,No,No,0.2674,Low
+EMP259,Finance,Accountant,82500,13,3,Yes,No,0.2671,Low
+EMP092,Operations,Operations Manager,79700,8,4,Yes,No,0.2633,Low
+EMP170,Finance,Financial Analyst,74600,6,5,No,No,0.2595,Low
+EMP088,Finance,Financial Analyst,42000,5,5,No,No,0.2587,Low
+EMP151,Marketing,Marketing Executive,47700,6,1,No,No,0.2583,Low
+EMP248,Marketing,Marketing Manager,70700,12,3,No,No,0.2581,Low
+EMP233,Finance,Finance Executive,46700,6,4,No,No,0.2501,Low
+EMP237,Sales,Sales Manager,54900,4,3,Yes,No,0.2501,Low
+EMP034,Marketing,Digital Marketing Analyst,23100,6,4,No,No,0.2495,Low
+EMP053,Marketing,Digital Marketing Analyst,36700,0,3,No,No,0.2474,Low
+EMP110,IT,Data Analyst,34700,1,4,No,No,0.2449,Low
+EMP161,Sales,Sales Manager,61800,5,3,No,No,0.2419,Low
+EMP118,IT,System Analyst,51800,5,4,No,No,0.2401,Low
+EMP244,Sales,Business Development Executive,55200,8,4,Yes,No,0.2376,Low
+EMP002,Marketing,Marketing Manager,62900,8,3,No,No,0.2331,Low
+EMP286,IT,System Analyst,60700,5,3,No,No,0.2329,Low
+EMP345,Sales,Sales Executive,34500,5,4,No,No,0.2312,Low
+EMP033,IT,System Analyst,65700,11,4,No,No,0.2307,Low
+EMP315,Operations,Operations Executive,21400,2,2,Yes,No,0.2296,Low
+EMP184,Operations,Process Analyst,26500,2,3,No,Yes,0.2286,Low
+EMP197,Operations,Process Analyst,29800,4,4,No,No,0.2228,Low
+EMP154,HR,HR Manager,64500,8,3,No,No,0.2201,Low
+EMP132,Sales,Sales Manager,84000,8,3,No,No,0.2195,Low
+EMP130,HR,Recruiter,43500,1,3,No,No,0.2193,Low
+EMP267,Finance,Financial Analyst,63200,11,4,No,No,0.2189,Low
+EMP028,HR,Recruiter,60300,9,3,Yes,Yes,0.2163,Low
+EMP146,IT,System Analyst,70900,10,4,No,No,0.2159,Low
+EMP291,IT,Software Engineer,71300,9,2,No,No,0.2138,Low
+EMP234,HR,HR Executive,39200,3,4,No,No,0.2124,Low
+EMP300,IT,Data Analyst,52600,10,2,No,No,0.2106,Low
+EMP163,Finance,Financial Analyst,82700,13,3,Yes,No,0.2106,Low
+EMP094,Finance,Financial Analyst,58300,6,2,No,No,0.2087,Low
+EMP128,Operations,Process Analyst,58200,8,1,Yes,No,0.2069,Low
+EMP030,IT,Software Engineer,31000,6,5,Yes,No,0.2052,Low
+EMP003,Operations,Operations Manager,40600,4,3,No,No,0.198,Low
+EMP096,HR,HR Executive,51700,6,5,No,No,0.1963,Low
+EMP059,IT,System Analyst,60300,7,4,No,No,0.1921,Low
+EMP120,HR,HR Manager,56200,5,4,No,No,0.1917,Low
+EMP257,Marketing,Marketing Manager,46200,7,3,No,No,0.1893,Low
+EMP324,Sales,Business Development Executive,30800,1,4,No,Yes,0.1892,Low
+EMP077,Operations,Operations Manager,56500,5,5,No,No,0.1839,Low
+EMP206,IT,Software Engineer,64400,6,3,Yes,No,0.1837,Low
+EMP165,IT,Data Analyst,66300,13,5,Yes,No,0.1798,Low
+EMP038,IT,Software Engineer,46300,5,3,No,No,0.1751,Low
+EMP025,HR,Recruiter,20000,3,3,No,Yes,0.1697,Low
+EMP185,Sales,Sales Manager,51500,5,4,No,No,0.165,Low
+EMP045,Sales,Business Development Executive,57700,8,5,No,No,0.1631,Low
+EMP299,Finance,Financial Analyst,59100,8,4,No,No,0.1625,Low
+EMP273,Operations,Process Analyst,20000,0,3,No,No,0.1616,Low
+EMP127,Operations,Process Analyst,52400,4,3,Yes,No,0.16,Low
+EMP145,Sales,Business Development Executive,92700,12,4,Yes,No,0.1588,Low
+EMP180,IT,Data Analyst,52500,8,3,No,No,0.1586,Low
+EMP311,Sales,Sales Manager,38100,5,3,Yes,No,0.1572,Low
+EMP074,Operations,Operations Manager,50800,6,3,No,No,0.1557,Low
+EMP101,IT,System Analyst,54400,8,3,No,No,0.1547,Low
+EMP344,Sales,Business Development Executive,62300,9,3,No,No,0.154,Low
+EMP150,Sales,Sales Executive,65400,11,3,Yes,No,0.1518,Low
+EMP312,IT,Data Analyst,77300,10,1,No,No,0.1514,Low
+EMP079,Sales,Sales Manager,38500,6,4,No,No,0.151,Low
+EMP261,Finance,Accountant,34300,5,3,No,No,0.151,Low
+EMP260,IT,Software Engineer,33500,0,5,No,Yes,0.1502,Low
+EMP148,HR,HR Executive,66900,9,3,No,No,0.149,Low
+EMP326,Operations,Operations Executive,31900,0,5,No,No,0.1482,Low
+EMP212,Finance,Accountant,43000,5,3,No,No,0.1445,Low
+EMP055,Finance,Finance Executive,51300,8,4,Yes,No,0.1428,Low
+EMP339,HR,Recruiter,80200,10,3,No,No,0.1407,Low
+EMP231,Operations,Process Analyst,20000,0,3,Yes,No,0.1396,Low
+EMP306,Marketing,Digital Marketing Analyst,75300,9,5,Yes,No,0.1378,Low
+EMP149,IT,Data Analyst,101500,15,5,Yes,No,0.134,Low
+EMP288,HR,Recruiter,55500,8,4,No,Yes,0.1325,Low
+EMP031,Finance,Finance Executive,63400,8,5,Yes,No,0.1324,Low
+EMP247,Sales,Business Development Executive,37900,7,3,No,No,0.1315,Low
+EMP122,Marketing,Marketing Manager,67500,13,3,No,No,0.1306,Low
+EMP308,Sales,Sales Executive,75500,10,3,No,No,0.1266,Low
+EMP138,Operations,Process Analyst,69200,9,3,Yes,No,0.1244,Low
+EMP042,HR,Recruiter,48300,8,5,No,No,0.1243,Low
+EMP157,Finance,Finance Executive,53600,9,3,No,No,0.1243,Low
+EMP004,Finance,Financial Analyst,29200,6,4,No,Yes,0.1237,Low
+EMP290,Finance,Accountant,69400,14,3,Yes,No,0.1228,Low
+EMP245,IT,Software Engineer,58700,8,3,No,No,0.1226,Low
+EMP070,Marketing,Digital Marketing Analyst,55700,9,3,No,No,0.1214,Low
+EMP253,Operations,Operations Manager,40200,3,5,No,No,0.1184,Low
+EMP056,Marketing,Marketing Manager,86400,12,4,No,No,0.117,Low
+EMP107,Sales,Sales Manager,78300,13,5,No,No,0.1155,Low
+EMP116,Operations,Operations Executive,105600,15,3,Yes,No,0.1146,Low
+EMP333,IT,Data Analyst,56900,7,4,No,No,0.1119,Low
+EMP072,IT,Software Engineer,45900,5,4,No,No,0.1084,Low
+EMP271,Operations,Operations Manager,71400,10,2,No,No,0.1081,Low
+EMP166,Operations,Operations Executive,20000,1,4,No,No,0.1072,Low
+EMP032,IT,Software Engineer,56600,6,4,No,No,0.1067,Low
+EMP274,Marketing,Marketing Manager,29900,4,5,No,Yes,0.1018,Low
+EMP147,Finance,Financial Analyst,50500,9,3,No,No,0.101,Low
+EMP226,Sales,Sales Manager,70000,10,5,No,No,0.0994,Low
+EMP275,HR,HR Executive,59700,7,4,Yes,No,0.0979,Low
+EMP040,HR,HR Executive,68300,9,3,Yes,No,0.0973,Low
+EMP224,Sales,Sales Executive,67200,9,4,No,No,0.0954,Low
+EMP347,Finance,Accountant,61900,7,4,No,No,0.0917,Low
+EMP219,Finance,Financial Analyst,44200,5,4,No,No,0.0912,Low
+EMP205,Finance,Accountant,90300,11,1,No,Yes,0.09,Low
+EMP331,Sales,Sales Executive,50900,6,3,Yes,No,0.0897,Low
+EMP217,Sales,Sales Manager,73300,14,4,No,No,0.0896,Low
+EMP011,IT,System Analyst,69400,11,4,Yes,No,0.0859,Low
+EMP123,Sales,Sales Executive,75500,11,4,Yes,No,0.0853,Low
+EMP037,Sales,Sales Executive,43200,8,4,No,Yes,0.0844,Low
+EMP058,IT,Software Engineer,85300,10,5,Yes,No,0.0834,Low
+EMP329,Sales,Sales Executive,63800,8,3,Yes,No,0.0825,Low
+EMP239,Finance,Accountant,53300,7,5,No,No,0.0822,Low
+EMP287,HR,Recruiter,61200,8,4,No,No,0.0769,Low
+EMP102,Finance,Accountant,63100,11,3,Yes,No,0.0759,Low
+EMP103,Sales,Sales Manager,74600,14,3,No,No,0.0747,Low
+EMP008,Operations,Operations Manager,55000,6,4,No,No,0.0726,Low
+EMP097,HR,Recruiter,59800,5,4,No,No,0.0725,Low
+EMP036,Operations,Operations Executive,39400,3,5,No,No,0.0703,Low
+EMP061,Sales,Business Development Executive,66100,5,4,No,No,0.0689,Low
+EMP229,Marketing,Marketing Executive,57000,8,3,No,No,0.0676,Low
+EMP348,IT,Data Analyst,45500,4,5,No,No,0.0656,Low
+EMP196,Sales,Sales Executive,73300,10,5,Yes,No,0.062,Low
+EMP305,Operations,Operations Executive,44500,6,5,No,No,0.0599,Low
+EMP301,IT,Data Analyst,62700,7,3,No,No,0.0574,Low
+EMP182,IT,Software Engineer,53500,7,3,No,No,0.0572,Low
+EMP250,Operations,Operations Executive,36500,6,4,Yes,No,0.056,Low
+EMP207,IT,Data Analyst,93600,17,3,Yes,No,0.0552,Low
+EMP156,Sales,Business Development Executive,62200,8,5,Yes,No,0.0552,Low
+EMP280,Operations,Process Analyst,53700,4,3,No,No,0.0551,Low
+EMP208,Finance,Finance Executive,51300,9,3,No,No,0.0516,Low
+EMP071,Operations,Process Analyst,60100,4,3,No,No,0.0486,Low
+EMP026,Operations,Operations Executive,62800,7,2,No,No,0.0472,Low
+EMP089,Marketing,Marketing Manager,71300,8,5,No,No,0.0469,Low
+EMP303,HR,HR Manager,90200,11,3,No,No,0.0444,Low
+EMP309,Operations,Operations Manager,53800,6,4,No,No,0.044,Low
+EMP218,Operations,Process Analyst,29300,8,3,Yes,No,0.0404,Low
+EMP117,Operations,Process Analyst,85400,13,3,No,No,0.0389,Low
+EMP189,HR,HR Executive,69100,13,5,No,No,0.0387,Low
+EMP204,Marketing,Marketing Executive,64400,7,2,Yes,Yes,0.0384,Low
+EMP114,Operations,Process Analyst,56300,7,3,No,No,0.038,Low
+EMP297,Operations,Operations Manager,20000,0,3,No,No,0.0373,Low
+EMP095,Operations,Process Analyst,54100,7,1,No,No,0.0344,Low
+EMP105,Marketing,Digital Marketing Analyst,83100,9,4,No,No,0.0305,Low
+EMP276,HR,Recruiter,65100,5,4,No,No,0.0298,Low
+EMP081,Operations,Operations Executive,65400,7,5,No,No,0.029,Low
+EMP343,IT,Data Analyst,102500,15,5,Yes,No,0.0277,Low
+EMP093,Operations,Operations Manager,51600,8,4,No,No,0.0237,Low
+EMP334,IT,Data Analyst,86500,15,3,Yes,No,0.0236,Low
+EMP022,IT,Data Analyst,60900,6,4,No,No,0.0223,Low
+EMP322,Operations,Operations Manager,53500,6,4,No,No,0.0215,Low
+EMP281,Marketing,Marketing Manager,60500,10,3,No,No,0.0206,Low
+EMP293,Operations,Process Analyst,65200,10,1,Yes,No,0.0164,Low
+EMP332,Operations,Operations Manager,77000,13,5,No,No,0.0153,Low
+EMP230,Finance,Finance Executive,74000,12,4,No,No,0.0135,Low
+EMP272,Operations,Process Analyst,89500,13,5,No,No,0.0125,Low
+EMP215,Operations,Operations Executive,54100,6,4,No,No,0.0104,Low
+EMP338,Operations,Process Analyst,87400,12,3,No,No,0.0092,Low
+EMP279,Operations,Process Analyst,51700,7,5,No,No,0.0089,Low
+EMP063,Operations,Process Analyst,60900,7,5,No,No,0.008,Low
+EMP277,Operations,Process Analyst,67200,10,5,Yes,No,0.0062,Low
+EMP013,Operations,Process Analyst,77500,12,4,No,No,0.005,Low
+EMP052,Operations,Process Analyst,64400,13,5,Yes,No,0.0046,Low
+EMP010,Operations,Process Analyst,83700,11,5,Yes,No,0.0043,Low
+EMP220,Operations,Operations Executive,93700,12,3,No,No,0.0025,Low

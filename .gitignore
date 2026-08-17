@@ -1,0 +1,21 @@
+# LibreOffice / Office lock and temp files
+.~lock.*#
+~$*
+*.tmp
+
+# Render artefacts from proofreading documents
+pg-*.jpg
+slide-*.jpg
+thumbnails*.jpg
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

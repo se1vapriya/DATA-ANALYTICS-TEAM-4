@@ -1,0 +1,114 @@
+======================================================================
+Q0.3 overall attrition
+----------------------------------------------------------------------
+ total_employees  employees_left  attrition_rate_pct
+             350              37               10.57
+======================================================================
+Q1 dept attrition
+----------------------------------------------------------------------
+ dept_name  headcount  employees_left  attrition_rate_pct  avg_salary
+        IT         80              12               15.00     50709.0
+ Marketing         42               5               11.90     45707.0
+     Sales         79               9               11.39     49524.0
+   Finance         49               5               10.20     50439.0
+        HR         40               4               10.00     51648.0
+Operations         60               2                3.33     48665.0
+======================================================================
+Q2 HAVING above company avg
+----------------------------------------------------------------------
+dept_name  headcount  attrition_rate_pct
+       IT         80               15.00
+Marketing         42               11.90
+    Sales         79               11.39
+======================================================================
+Q3 RANK departments
+----------------------------------------------------------------------
+ dept_name  headcount  employees_left  attrition_rate_pct  attrition_rank  pct_of_all_leavers
+        IT         80              12               15.00               1               32.43
+ Marketing         42               5               11.90               2               13.51
+     Sales         79               9               11.39               3               24.32
+   Finance         49               5               10.20               4               13.51
+        HR         40               4               10.00               5               10.81
+Operations         60               2                3.33               6                5.41
+======================================================================
+Q4 worst role per dept
+----------------------------------------------------------------------
+ dept_name                     role_title  headcount  employees_left  attrition_rate_pct
+        IT                 System Analyst         26               8               30.77
+ Marketing            Marketing Executive         11               3               27.27
+        HR                      Recruiter         19               4               21.05
+   Finance              Financial Analyst         18               3               16.67
+     Sales Business Development Executive         32               4               12.50
+Operations                Process Analyst         27               2                7.41
+======================================================================
+Q5 salary leavers vs stayers
+----------------------------------------------------------------------
+attrition  employees  avg_salary  min_salary  max_salary
+       No        313     50782.0       20000      105600
+      Yes         37     39227.0       20000       90300
+======================================================================
+Q6 salary band
+----------------------------------------------------------------------
+salary_band  headcount  employees_left  attrition_rate_pct
+  Below 30K         66              13               19.70
+    30K-49K        107              15               14.02
+    50K-69K        124               7                5.65
+       70K+         53               2                3.77
+======================================================================
+Q8 pay position vs attrition
+----------------------------------------------------------------------
+            pay_position  headcount  employees_left  attrition_rate_pct
+At or above dept average        181               9                4.97
+      Below dept average        169              28               16.57
+======================================================================
+Q9 experience group
+----------------------------------------------------------------------
+   experience_group  headcount  employees_left  attrition_rate_pct  avg_salary
+   Junior (0-2 yrs)         83              17               20.48     27384.0
+Mid-Level (3-5 yrs)         82              10               12.20     43104.0
+    Senior (6+ yrs)        185              10                5.41     62371.0
+======================================================================
+Q10 tenure band
+----------------------------------------------------------------------
+ tenure_band  headcount  employees_left  attrition_rate_pct
+Under 1 year         90              15               16.67
+   1-3 years        125              14               11.20
+   4-6 years        104               8                7.69
+    7+ years         31               0                0.00
+======================================================================
+Q11 profile leavers vs stayers
+----------------------------------------------------------------------
+attrition  employees  avg_experience_yrs  avg_tenure_yrs  avg_age  avg_job_satisfaction
+       No        313                 6.1             3.0     32.6                  3.32
+      Yes         37                 3.6             1.9     28.6                  2.68
+======================================================================
+Q12 promotion vs attrition
+----------------------------------------------------------------------
+ever_promoted  headcount  employees_left  attrition_rate_pct
+           No        253              23                9.09
+          Yes         97              14               14.43
+======================================================================
+Q13 who gets promoted
+----------------------------------------------------------------------
+ever_promoted  headcount  avg_experience_yrs  avg_salary  avg_performance
+           No        253                 6.0     50166.0             3.34
+          Yes         97                 5.4     47980.0             3.38
+======================================================================
+Q14 promotion x experience
+----------------------------------------------------------------------
+   experience_group ever_promoted  headcount  employees_left  attrition_rate_pct
+   Junior (0-2 yrs)            No         55               9               16.36
+   Junior (0-2 yrs)           Yes         28               8               28.57
+Mid-Level (3-5 yrs)            No         58               6               10.34
+Mid-Level (3-5 yrs)           Yes         24               4               16.67
+    Senior (6+ yrs)            No        140               8                5.71
+    Senior (6+ yrs)           Yes         45               2                4.44
+======================================================================
+Q16 risk score validation
+----------------------------------------------------------------------
+ risk_score  headcount  employees_left  attrition_rate_pct
+          0         97               2                2.06
+          1        128              12                9.38
+          2         78               9               11.54
+          3         37              12               32.43
+          4         10               2               20.00

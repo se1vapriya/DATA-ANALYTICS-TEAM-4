@@ -1,0 +1,351 @@
+EmployeeID,Age,Gender,Department,JobRole,Salary,Experience,YearsAtCompany,JobSatisfaction,WorkLifeBalance,Overtime,Promoted,PerformanceRating,Attrition
+EMP158,21,Male,Operations,Process Analyst,20000,0,0,4,4,Yes,No,3,No
+EMP342,24,Male,HR,Recruiter,29400,3,2,5,3,No,No,4,No
+EMP316,26,Female,Finance,Financial Analyst,44200,4,3,5,2,No,Yes,3,No
+EMP235,28,Male,IT,Data Analyst,40100,2,0,3,3,No,Yes,3,No
+EMP156,37,Male,Sales,Business Development Executive,62200,8,2,5,5,Yes,No,3,No
+EMP275,36,Male,HR,HR Executive,59700,7,3,4,1,Yes,No,4,No
+EMP305,34,Male,Operations,Operations Executive,44500,6,6,5,2,No,No,3,No
+EMP228,22,Female,Sales,Sales Executive,34300,0,0,3,5,No,No,4,No
+EMP279,33,Male,Operations,Process Analyst,51700,7,4,5,4,No,No,3,No
+EMP186,25,Male,Finance,Finance Executive,36100,1,1,1,4,No,No,5,No
+EMP076,22,Female,Operations,Process Analyst,20000,0,0,1,5,Yes,Yes,4,No
+EMP125,21,Female,Sales,Sales Manager,20000,0,0,2,4,No,No,3,Yes
+EMP169,35,Female,IT,Data Analyst,52500,8,3,4,5,No,No,2,No
+EMP127,31,Male,Operations,Process Analyst,52400,4,4,3,1,Yes,No,4,No
+EMP174,37,Male,Sales,Business Development Executive,87100,10,5,1,3,No,No,4,No
+EMP040,40,Male,HR,HR Executive,68300,9,5,3,3,Yes,No,4,No
+EMP298,30,Female,IT,Data Analyst,56000,5,5,3,5,Yes,No,3,Yes
+EMP078,31,Male,IT,System Analyst,37900,5,5,5,3,No,No,3,No
+EMP057,36,Male,IT,System Analyst,60900,10,6,1,1,No,No,4,Yes
+EMP119,26,Female,Marketing,Marketing Executive,28600,0,0,5,3,No,No,3,No
+EMP234,29,Male,HR,HR Executive,39200,3,1,4,1,No,No,3,No
+EMP046,30,Female,Finance,Financial Analyst,44200,7,2,2,2,Yes,No,4,No
+EMP183,28,Female,Marketing,Marketing Manager,29300,2,2,2,3,Yes,No,2,No
+EMP273,21,Male,Operations,Process Analyst,20000,0,0,3,3,No,No,5,No
+EMP083,32,Male,Sales,Business Development Executive,41000,2,0,1,2,No,No,5,No
+EMP026,34,Male,Operations,Operations Executive,62800,7,5,2,4,No,No,4,No
+EMP239,34,Female,Finance,Accountant,53300,7,1,5,4,No,Yes,2,No
+EMP010,37,Male,Operations,Process Analyst,83700,11,6,5,5,Yes,No,4,No
+EMP094,29,Male,Finance,Financial Analyst,58300,6,1,2,2,No,No,5,No
+EMP196,37,Male,Sales,Sales Executive,73300,10,6,5,5,Yes,No,3,No
+EMP295,21,Female,IT,System Analyst,25000,0,0,3,4,Yes,No,4,No
+EMP178,25,Female,Sales,Business Development Executive,36900,2,0,4,3,Yes,No,2,No
+EMP023,34,Female,Sales,Sales Manager,58500,6,1,4,1,Yes,No,4,No
+EMP120,35,Female,HR,HR Manager,56200,5,2,4,5,No,No,1,No
+EMP283,34,Female,Sales,Business Development Executive,48700,7,6,3,5,Yes,No,3,No
+EMP056,38,Male,Marketing,Marketing Manager,86400,12,6,4,4,No,Yes,1,No
+EMP043,41,Male,IT,System Analyst,74500,9,8,3,3,No,No,3,No
+EMP031,37,Male,Finance,Finance Executive,63400,8,4,5,4,Yes,No,3,No
+EMP209,31,Female,IT,Data Analyst,32400,2,1,4,1,No,No,4,No
+EMP310,29,Female,Sales,Business Development Executive,49500,8,4,2,4,No,No,3,Yes
+EMP114,33,Male,Operations,Process Analyst,56300,7,4,3,3,No,No,3,No
+EMP085,32,Male,Sales,Sales Executive,21300,3,1,4,4,Yes,Yes,3,No
+EMP338,42,Male,Operations,Process Analyst,87400,12,7,3,5,No,No,3,No
+EMP006,28,Male,IT,Software Engineer,34100,3,0,4,5,No,No,3,No
+EMP250,36,Male,Operations,Operations Executive,36500,6,3,4,3,Yes,No,3,No
+EMP153,37,Female,IT,Data Analyst,59200,10,8,2,2,No,No,4,No
+EMP058,36,Female,IT,Software Engineer,85300,10,3,5,1,Yes,No,5,No
+EMP289,34,Female,Sales,Sales Executive,46100,6,4,3,3,No,Yes,3,No
+EMP074,34,Male,Operations,Operations Manager,50800,6,5,3,4,No,No,3,No
+EMP324,28,Male,Sales,Business Development Executive,30800,1,0,4,1,No,Yes,4,Yes
+EMP339,37,Male,HR,Recruiter,80200,10,5,3,4,No,No,3,No
+EMP004,35,Male,Finance,Financial Analyst,29200,6,0,4,5,No,No,2,Yes
+EMP109,26,Female,Sales,Business Development Executive,38600,3,0,4,3,Yes,No,4,No
+EMP110,28,Male,IT,Data Analyst,34700,1,0,4,2,No,No,4,No
+EMP241,30,Male,Marketing,Digital Marketing Analyst,33800,8,2,2,4,No,No,5,No
+EMP286,29,Female,IT,System Analyst,60700,5,3,3,5,No,Yes,5,No
+EMP047,34,Female,Sales,Sales Manager,22100,1,0,3,4,No,Yes,1,No
+EMP204,30,Female,Marketing,Marketing Executive,64400,7,3,2,3,Yes,No,5,Yes
+EMP073,29,Male,IT,System Analyst,40800,5,2,3,3,No,No,4,No
+EMP115,34,Male,Finance,Accountant,51000,7,5,2,4,No,Yes,3,No
+EMP177,28,Female,Finance,Finance Executive,45700,3,3,4,1,Yes,No,4,No
+EMP034,33,Male,Marketing,Digital Marketing Analyst,23100,6,4,4,4,No,Yes,4,No
+EMP064,31,Male,Sales,Business Development Executive,52000,6,6,2,5,No,Yes,3,Yes
+EMP340,32,Female,IT,Software Engineer,56800,8,6,3,3,Yes,No,3,No
+EMP077,27,Male,Operations,Operations Manager,56500,5,5,5,3,No,No,2,No
+EMP095,34,Female,Operations,Process Analyst,54100,7,1,1,4,No,No,4,No
+EMP182,36,Female,IT,Software Engineer,53500,7,1,3,3,No,No,5,No
+EMP180,39,Male,IT,Data Analyst,52500,8,0,3,1,No,No,3,No
+EMP200,21,Female,Operations,Operations Executive,27800,0,0,2,4,No,Yes,5,No
+EMP327,29,Male,HR,Recruiter,51900,4,2,5,2,No,No,3,No
+EMP229,38,Female,Marketing,Marketing Executive,57000,8,4,3,5,No,No,4,No
+EMP079,34,Female,Sales,Sales Manager,38500,6,2,4,4,No,Yes,4,No
+EMP091,31,Male,IT,Software Engineer,44600,4,4,1,3,No,No,3,No
+EMP017,34,Female,Sales,Sales Manager,36100,4,1,2,3,Yes,No,5,No
+EMP067,35,Male,IT,Software Engineer,62800,9,5,1,3,No,Yes,4,No
+EMP288,29,Female,HR,Recruiter,55500,8,4,4,3,No,No,3,Yes
+EMP008,29,Female,Operations,Operations Manager,55000,6,4,4,3,No,No,4,No
+EMP111,21,Female,Sales,Sales Executive,30600,0,0,4,3,No,No,4,No
+EMP203,44,Female,IT,System Analyst,67800,11,4,3,1,Yes,No,2,No
+EMP311,36,Male,Sales,Sales Manager,38100,5,4,3,3,Yes,No,5,No
+EMP313,33,Female,IT,Data Analyst,50200,7,2,3,1,Yes,No,4,No
+EMP138,36,Female,Operations,Process Analyst,69200,9,8,3,4,Yes,Yes,3,No
+EMP154,42,Female,HR,HR Manager,64500,8,2,3,4,No,No,2,No
+EMP102,39,Male,Finance,Accountant,63100,11,3,3,3,Yes,No,4,No
+EMP263,27,Male,IT,System Analyst,44300,4,0,1,3,No,No,3,Yes
+EMP061,33,Male,Sales,Business Development Executive,66100,5,3,4,2,No,No,4,No
+EMP347,35,Male,Finance,Accountant,61900,7,2,4,2,No,No,2,No
+EMP249,21,Male,Marketing,Marketing Executive,29900,0,0,4,5,No,Yes,3,No
+EMP251,27,Male,Sales,Sales Manager,24900,0,0,3,3,No,No,4,No
+EMP211,21,Female,HR,Recruiter,25200,0,0,2,4,Yes,No,1,No
+EMP315,29,Male,Operations,Operations Executive,21400,2,0,2,5,Yes,No,4,No
+EMP018,28,Male,HR,Recruiter,28200,1,0,5,3,Yes,No,3,No
+EMP141,21,Male,Marketing,Digital Marketing Analyst,20000,0,0,2,5,Yes,No,2,No
+EMP025,38,Female,HR,Recruiter,20000,3,3,3,4,No,No,3,Yes
+EMP308,40,Male,Sales,Sales Executive,75500,10,4,3,2,No,Yes,3,No
+EMP332,41,Female,Operations,Operations Manager,77000,13,5,5,1,No,No,3,No
+EMP223,43,Male,IT,Software Engineer,70000,12,3,3,2,No,No,2,No
+EMP240,32,Female,IT,Data Analyst,28000,3,0,3,4,No,No,4,No
+EMP346,37,Male,Finance,Accountant,71000,12,5,4,2,Yes,No,3,No
+EMP198,28,Male,Marketing,Marketing Executive,63000,5,4,5,1,No,No,3,No
+EMP133,29,Female,IT,Software Engineer,36700,2,2,3,5,No,Yes,4,No
+EMP259,36,Female,Finance,Accountant,82500,13,6,3,2,Yes,Yes,2,No
+EMP329,37,Male,Sales,Sales Executive,63800,8,3,3,3,Yes,No,3,No
+EMP335,27,Female,IT,Data Analyst,37200,3,1,3,3,Yes,No,3,No
+EMP020,29,Male,Sales,Sales Executive,53500,7,0,4,3,No,No,3,No
+EMP140,24,Male,Marketing,Marketing Executive,20000,1,0,1,3,No,Yes,4,Yes
+EMP080,42,Female,IT,System Analyst,85900,13,7,4,4,Yes,No,2,No
+EMP117,39,Female,Operations,Process Analyst,85400,13,6,3,3,No,No,4,No
+EMP019,31,Female,Sales,Business Development Executive,41600,4,2,2,4,Yes,No,4,No
+EMP224,36,Male,Sales,Sales Executive,67200,9,5,4,3,No,No,5,No
+EMP105,38,Male,Marketing,Digital Marketing Analyst,83100,9,1,4,4,No,No,2,No
+EMP272,42,Female,Operations,Process Analyst,89500,13,5,5,2,No,No,2,No
+EMP032,36,Male,IT,Software Engineer,56600,6,2,4,2,No,No,3,No
+EMP255,21,Male,IT,System Analyst,20000,0,0,4,2,Yes,No,4,No
+EMP149,46,Female,IT,Data Analyst,101500,15,10,5,4,Yes,No,4,No
+EMP181,25,Male,Sales,Sales Manager,22800,2,0,3,2,Yes,No,3,No
+EMP333,35,Female,IT,Data Analyst,56900,7,4,4,4,No,No,4,No
+EMP306,37,Female,Marketing,Digital Marketing Analyst,75300,9,5,5,4,Yes,No,1,No
+EMP266,29,Female,Operations,Operations Manager,31800,3,0,1,3,No,No,3,No
+EMP164,33,Female,HR,HR Executive,67300,8,6,3,3,No,Yes,4,No
+EMP060,26,Female,Sales,Sales Executive,20000,0,0,3,3,Yes,Yes,4,Yes
+EMP148,32,Male,HR,HR Executive,66900,9,7,3,1,No,No,4,No
+EMP293,40,Male,Operations,Process Analyst,65200,10,5,1,5,Yes,No,4,No
+EMP112,28,Female,IT,System Analyst,20000,0,0,4,3,Yes,Yes,4,No
+EMP146,33,Female,IT,System Analyst,70900,10,5,4,3,No,No,4,No
+EMP016,36,Male,IT,System Analyst,55000,8,6,1,2,Yes,No,5,Yes
+EMP221,33,Female,Finance,Accountant,56600,4,0,3,1,No,No,5,No
+EMP007,32,Male,IT,Data Analyst,36900,6,0,3,3,Yes,Yes,5,No
+EMP254,21,Female,Sales,Business Development Executive,21600,0,0,3,1,No,Yes,4,No
+EMP232,36,Male,HR,Recruiter,58700,10,6,4,3,No,No,1,No
+EMP011,43,Female,IT,System Analyst,69400,11,4,4,1,Yes,No,3,No
+EMP159,24,Female,Sales,Sales Executive,38200,2,1,5,4,No,No,4,No
+EMP278,28,Male,Finance,Accountant,23700,2,0,3,4,No,No,3,No
+EMP082,31,Male,Finance,Finance Executive,38200,2,1,2,4,No,Yes,4,No
+EMP220,42,Female,Operations,Operations Executive,93700,12,3,3,3,No,No,4,No
+EMP197,28,Male,Operations,Process Analyst,29800,4,3,4,2,No,No,3,No
+EMP173,23,Female,HR,Recruiter,37400,0,0,4,2,Yes,Yes,4,Yes
+EMP176,25,Male,IT,Software Engineer,47600,3,0,1,4,No,No,3,No
+EMP233,27,Female,Finance,Finance Executive,46700,6,3,4,5,No,Yes,4,No
+EMP330,26,Male,Sales,Sales Executive,38800,3,3,5,5,Yes,No,3,Yes
+EMP093,37,Male,Operations,Operations Manager,51600,8,3,4,3,No,No,3,No
+EMP070,34,Female,Marketing,Digital Marketing Analyst,55700,9,4,3,4,No,Yes,5,No
+EMP302,30,Male,HR,HR Executive,28800,3,1,4,2,No,No,2,No
+EMP097,33,Female,HR,Recruiter,59800,5,1,4,4,No,No,4,No
+EMP144,27,Male,Sales,Sales Manager,32400,1,1,3,3,Yes,Yes,4,No
+EMP268,28,Male,Operations,Operations Manager,49900,6,6,3,3,No,No,3,No
+EMP098,27,Male,Sales,Business Development Executive,40600,3,2,4,3,No,Yes,3,No
+EMP345,33,Male,Sales,Sales Executive,34500,5,0,4,4,No,No,4,No
+EMP069,26,Male,IT,System Analyst,35600,2,2,1,2,No,Yes,3,Yes
+EMP024,27,Male,Sales,Sales Executive,20000,2,0,3,5,Yes,No,2,No
+EMP038,31,Male,IT,Software Engineer,46300,5,1,3,4,No,No,4,No
+EMP145,43,Female,Sales,Business Development Executive,92700,12,11,4,2,Yes,No,4,No
+EMP123,40,Female,Sales,Sales Executive,75500,11,7,4,3,Yes,No,4,No
+EMP068,28,Female,Operations,Process Analyst,32500,4,4,2,3,No,No,2,No
+EMP280,31,Female,Operations,Process Analyst,53700,4,3,3,2,No,No,4,No
+EMP290,47,Male,Finance,Accountant,69400,14,7,3,4,Yes,No,3,No
+EMP126,41,Male,Sales,Business Development Executive,68400,9,0,3,4,No,Yes,3,No
+EMP147,40,Female,Finance,Financial Analyst,50500,9,5,3,3,No,No,3,No
+EMP194,30,Male,Finance,Finance Executive,25300,1,1,1,4,No,No,3,Yes
+EMP087,34,Female,Operations,Operations Manager,27800,2,2,4,3,No,No,3,No
+EMP296,25,Male,HR,HR Manager,23500,2,0,5,5,No,Yes,3,No
+EMP210,25,Male,IT,System Analyst,20000,0,0,1,3,No,No,3,Yes
+EMP297,21,Male,Operations,Operations Manager,20000,0,0,3,5,No,No,4,No
+EMP166,22,Female,Operations,Operations Executive,20000,1,0,4,3,No,No,3,No
+EMP267,39,Male,Finance,Financial Analyst,63200,11,7,4,4,No,No,2,No
+EMP168,32,Female,IT,Software Engineer,43600,2,2,3,2,No,Yes,3,Yes
+EMP246,25,Male,Marketing,Marketing Manager,36200,2,1,1,4,No,No,4,No
+EMP245,36,Male,IT,Software Engineer,58700,8,3,3,3,No,No,2,No
+EMP243,28,Female,Marketing,Marketing Manager,38400,2,0,4,4,No,Yes,1,Yes
+EMP130,28,Female,HR,Recruiter,43500,1,0,3,4,No,No,5,No
+EMP039,30,Male,Finance,Financial Analyst,35300,3,3,2,2,No,No,2,No
+EMP012,23,Male,Marketing,Digital Marketing Analyst,36900,0,0,2,3,Yes,No,4,No
+EMP226,31,Male,Sales,Sales Manager,70000,10,6,5,3,No,No,5,No
+EMP184,26,Male,Operations,Process Analyst,26500,2,2,3,3,No,No,3,Yes
+EMP113,27,Male,Marketing,Marketing Executive,42800,5,3,2,4,No,Yes,5,No
+EMP225,25,Male,Sales,Sales Manager,21000,2,1,4,4,No,No,4,No
+EMP256,32,Male,HR,Recruiter,60600,6,3,2,1,Yes,No,3,No
+EMP118,28,Female,IT,System Analyst,51800,5,2,4,5,No,Yes,4,No
+EMP323,39,Male,Finance,Finance Executive,69900,13,7,2,3,No,No,4,No
+EMP337,21,Female,Operations,Process Analyst,20000,0,0,4,5,Yes,No,5,No
+EMP326,25,Male,Operations,Operations Executive,31900,0,0,5,4,No,No,3,No
+EMP317,38,Female,Sales,Business Development Executive,83100,9,2,5,4,Yes,Yes,2,No
+EMP165,43,Male,IT,Data Analyst,66300,13,9,5,4,Yes,No,3,No
+EMP282,34,Female,Sales,Business Development Executive,54500,9,5,3,2,Yes,Yes,4,No
+EMP325,30,Female,Marketing,Digital Marketing Analyst,24600,1,1,3,3,Yes,No,2,No
+EMP155,25,Male,Marketing,Digital Marketing Analyst,20800,0,0,3,3,No,Yes,3,No
+EMP238,26,Female,IT,System Analyst,37300,4,4,2,2,No,No,4,No
+EMP003,25,Female,Operations,Operations Manager,40600,4,1,3,4,No,Yes,1,No
+EMP116,45,Male,Operations,Operations Executive,105600,15,8,3,5,Yes,Yes,2,No
+EMP248,37,Male,Marketing,Marketing Manager,70700,12,10,3,3,No,No,3,No
+EMP195,36,Female,Sales,Business Development Executive,73100,8,7,4,3,Yes,No,3,No
+EMP281,40,Male,Marketing,Marketing Manager,60500,10,1,3,5,No,No,4,No
+EMP121,23,Male,Operations,Operations Manager,23800,0,0,4,2,No,Yes,4,No
+EMP287,35,Male,HR,Recruiter,61200,8,2,4,3,No,No,4,No
+EMP199,30,Male,Marketing,Marketing Manager,47700,3,3,4,4,No,Yes,4,No
+EMP303,38,Male,HR,HR Manager,90200,11,8,3,3,No,No,4,No
+EMP128,41,Female,Operations,Process Analyst,58200,8,5,1,2,Yes,Yes,4,No
+EMP075,22,Female,Operations,Operations Manager,20000,1,1,4,2,No,No,4,No
+EMP284,29,Female,IT,Software Engineer,30500,4,0,2,5,No,No,2,No
+EMP030,28,Male,IT,Software Engineer,31000,6,5,5,4,Yes,No,5,No
+EMP084,25,Female,IT,Software Engineer,27900,3,0,2,4,Yes,Yes,1,No
+EMP291,38,Male,IT,Software Engineer,71300,9,6,2,1,No,No,5,No
+EMP108,26,Male,Operations,Operations Manager,23700,1,1,3,4,Yes,Yes,5,No
+EMP230,45,Male,Finance,Finance Executive,74000,12,5,4,4,No,Yes,4,No
+EMP212,33,Male,Finance,Accountant,43000,5,0,3,5,No,No,5,No
+EMP134,36,Female,Sales,Business Development Executive,62900,13,5,2,4,No,Yes,4,No
+EMP185,31,Female,Sales,Sales Manager,51500,5,1,4,3,No,No,2,No
+EMP257,34,Male,Marketing,Marketing Manager,46200,7,5,3,4,No,Yes,4,No
+EMP045,37,Male,Sales,Business Development Executive,57700,8,3,5,3,No,Yes,2,No
+EMP322,34,Female,Operations,Operations Manager,53500,6,4,4,2,No,No,5,No
+EMP066,30,Male,HR,HR Executive,55600,4,0,3,5,Yes,Yes,4,No
+EMP262,24,Male,Marketing,Marketing Executive,36100,3,3,1,2,No,No,1,Yes
+EMP086,30,Male,Sales,Business Development Executive,73000,8,6,1,4,No,No,4,No
+EMP187,28,Male,Operations,Operations Manager,49900,6,5,1,1,No,No,2,No
+EMP071,34,Male,Operations,Process Analyst,60100,4,4,3,5,No,Yes,4,No
+EMP160,21,Male,Operations,Operations Executive,20000,0,0,2,3,No,No,3,No
+EMP013,47,Female,Operations,Process Analyst,77500,12,6,4,4,No,No,3,No
+EMP036,28,Female,Operations,Operations Executive,39400,3,2,5,4,No,Yes,4,No
+EMP029,26,Male,Finance,Financial Analyst,32800,5,5,4,4,No,No,2,No
+EMP171,21,Male,Finance,Finance Executive,20000,0,0,4,3,No,Yes,5,No
+EMP143,34,Female,HR,Recruiter,56700,9,5,2,3,Yes,No,3,No
+EMP151,30,Female,Marketing,Marketing Executive,47700,6,4,1,4,No,No,5,No
+EMP222,26,Female,Finance,Financial Analyst,30900,3,2,4,2,No,No,2,No
+EMP132,32,Female,Sales,Sales Manager,84000,8,4,3,4,No,No,3,No
+EMP247,33,Female,Sales,Business Development Executive,37900,7,2,3,3,No,No,5,No
+EMP052,47,Male,Operations,Process Analyst,64400,13,11,5,3,Yes,No,3,No
+EMP096,32,Female,HR,HR Executive,51700,6,5,5,1,No,No,4,No
+EMP269,38,Female,Sales,Business Development Executive,56300,10,4,3,3,No,Yes,4,No
+EMP179,32,Male,Marketing,Marketing Manager,61300,7,1,2,3,Yes,Yes,3,No
+EMP205,36,Female,Finance,Accountant,90300,11,2,1,4,No,Yes,3,Yes
+EMP124,29,Male,IT,System Analyst,24500,2,0,1,3,No,No,5,No
+EMP042,38,Female,HR,Recruiter,48300,8,3,5,3,No,No,3,No
+EMP090,43,Male,HR,Recruiter,77100,11,0,3,4,Yes,Yes,2,No
+EMP334,45,Male,IT,Data Analyst,86500,15,6,3,3,Yes,No,4,No
+EMP207,54,Male,IT,Data Analyst,93600,17,7,3,3,Yes,No,4,No
+EMP137,33,Male,HR,HR Manager,52900,4,0,2,4,No,No,4,No
+EMP027,38,Female,IT,Software Engineer,44300,8,3,1,3,Yes,No,3,No
+EMP343,49,Female,IT,Data Analyst,102500,15,8,5,3,Yes,No,2,No
+EMP142,41,Female,Sales,Sales Executive,58500,10,6,1,3,Yes,No,3,No
+EMP292,30,Male,IT,Data Analyst,57200,8,2,2,4,No,No,4,No
+EMP005,33,Male,IT,Software Engineer,30600,4,1,4,1,Yes,No,4,No
+EMP001,40,Male,Sales,Sales Executive,84300,14,9,2,4,No,Yes,3,No
+EMP328,35,Female,Finance,Accountant,83900,8,5,2,3,Yes,Yes,3,No
+EMP300,44,Male,IT,Data Analyst,52600,10,6,2,5,No,Yes,4,No
+EMP318,26,Female,IT,System Analyst,20000,1,0,4,2,Yes,No,2,Yes
+EMP101,42,Male,IT,System Analyst,54400,8,4,3,1,No,No,4,No
+EMP227,26,Female,Marketing,Digital Marketing Analyst,34200,1,0,5,1,No,Yes,3,No
+EMP193,31,Male,Marketing,Digital Marketing Analyst,52700,7,5,4,4,Yes,No,3,No
+EMP301,34,Female,IT,Data Analyst,62700,7,1,3,4,No,No,5,No
+EMP219,32,Female,Finance,Financial Analyst,44200,5,2,4,3,No,No,4,No
+EMP214,22,Female,Sales,Sales Executive,20000,1,1,4,1,Yes,Yes,4,No
+EMP104,27,Male,HR,HR Executive,20000,2,0,3,1,No,No,4,No
+EMP172,31,Male,IT,Data Analyst,32800,2,1,1,1,Yes,Yes,4,Yes
+EMP099,32,Male,IT,System Analyst,54400,6,3,5,1,Yes,Yes,5,No
+EMP037,36,Male,Sales,Sales Executive,43200,8,6,4,4,No,No,4,Yes
+EMP216,24,Male,Sales,Sales Executive,20000,0,0,4,4,No,No,4,No
+EMP062,27,Male,Sales,Business Development Executive,33900,4,3,3,3,No,No,4,No
+EMP048,31,Male,HR,HR Executive,44700,7,4,1,5,Yes,Yes,3,No
+EMP033,32,Male,IT,System Analyst,65700,11,7,4,4,No,Yes,4,No
+EMP201,21,Female,Finance,Finance Executive,20000,0,0,5,2,No,Yes,4,No
+EMP312,48,Male,IT,Data Analyst,77300,10,7,1,1,No,No,2,No
+EMP028,36,Male,HR,Recruiter,60300,9,6,3,1,Yes,No,2,Yes
+EMP276,31,Female,HR,Recruiter,65100,5,1,4,4,No,No,4,No
+EMP231,22,Female,Operations,Process Analyst,20000,0,0,3,5,Yes,No,3,No
+EMP261,32,Male,Finance,Accountant,34300,5,2,3,3,No,No,4,No
+EMP163,43,Female,Finance,Financial Analyst,82700,13,6,3,4,Yes,No,2,No
+EMP299,32,Male,Finance,Financial Analyst,59100,8,6,4,3,No,No,3,No
+EMP139,37,Male,Sales,Sales Manager,52100,7,3,1,1,No,No,2,No
+EMP063,39,Female,Operations,Process Analyst,60900,7,2,5,4,No,No,3,No
+EMP136,31,Male,Sales,Sales Manager,48300,5,0,3,2,No,No,4,No
+EMP129,21,Male,IT,System Analyst,25100,0,0,2,4,No,No,3,Yes
+EMP009,33,Female,Finance,Accountant,50800,3,3,3,4,Yes,No,3,No
+EMP065,26,Female,Sales,Business Development Executive,44000,2,0,4,3,Yes,No,3,No
+EMP015,31,Female,IT,Software Engineer,47400,7,6,4,4,No,No,5,No
+EMP157,39,Female,Finance,Finance Executive,53600,9,4,3,2,No,No,3,No
+EMP041,38,Female,IT,Data Analyst,63700,9,9,3,1,No,Yes,3,No
+EMP321,35,Male,HR,HR Executive,61700,9,4,2,4,No,Yes,4,No
+EMP285,29,Female,Finance,Financial Analyst,27700,1,1,3,4,Yes,No,3,Yes
+EMP217,44,Female,Sales,Sales Manager,73300,14,8,4,4,No,No,3,No
+EMP304,21,Male,Finance,Finance Executive,32800,0,0,3,4,Yes,No,3,No
+EMP237,32,Male,Sales,Sales Manager,54900,4,0,3,2,Yes,No,3,No
+EMP208,40,Male,Finance,Finance Executive,51300,9,2,3,3,No,No,4,No
+EMP213,27,Male,Finance,Financial Analyst,30800,3,0,3,4,Yes,Yes,3,No
+EMP319,33,Female,IT,System Analyst,40200,4,2,3,3,Yes,Yes,2,Yes
+EMP252,36,Female,Sales,Sales Executive,35400,6,4,2,5,No,No,1,No
+EMP341,34,Male,HR,HR Manager,32300,7,6,4,4,Yes,Yes,5,No
+EMP320,29,Female,Sales,Business Development Executive,63100,6,6,5,4,Yes,No,2,No
+EMP270,24,Female,Sales,Sales Executive,20000,2,0,5,3,No,Yes,4,No
+EMP202,42,Male,IT,Software Engineer,57400,10,5,1,3,No,No,2,No
+EMP162,37,Female,Finance,Accountant,63000,10,6,3,4,Yes,Yes,3,No
+EMP044,32,Male,Marketing,Marketing Executive,47400,6,3,3,1,No,No,1,No
+EMP218,38,Female,Operations,Process Analyst,29300,8,2,3,3,Yes,No,3,No
+EMP191,27,Male,IT,Data Analyst,41800,6,0,4,4,No,No,3,No
+EMP260,21,Male,IT,Software Engineer,33500,0,0,5,5,No,No,4,Yes
+EMP106,33,Male,Sales,Sales Executive,42500,7,2,4,1,No,No,3,No
+EMP054,24,Male,Marketing,Marketing Manager,20000,0,0,5,3,No,No,3,No
+EMP002,32,Male,Marketing,Marketing Manager,62900,8,3,3,3,No,No,1,No
+EMP050,36,Female,IT,Data Analyst,57100,4,1,5,5,Yes,Yes,2,No
+EMP081,38,Male,Operations,Operations Executive,65400,7,4,5,1,No,No,4,No
+EMP206,34,Male,IT,Software Engineer,64400,6,3,3,3,Yes,No,2,No
+EMP035,41,Female,Marketing,Marketing Manager,66000,11,7,2,4,No,No,3,No
+EMP264,32,Male,HR,Recruiter,69400,9,8,3,4,Yes,No,3,No
+EMP092,35,Male,Operations,Operations Manager,79700,8,0,4,3,Yes,No,3,No
+EMP053,25,Male,Marketing,Digital Marketing Analyst,36700,0,0,3,1,No,No,3,No
+EMP265,26,Male,Operations,Process Analyst,37300,3,3,2,1,Yes,No,3,Yes
+EMP242,26,Male,Marketing,Digital Marketing Analyst,53300,5,4,1,2,No,Yes,2,No
+EMP014,21,Female,IT,Data Analyst,20000,0,0,3,4,No,No,3,No
+EMP089,36,Male,Marketing,Marketing Manager,71300,8,5,5,2,No,No,4,No
+EMP274,26,Male,Marketing,Marketing Manager,29900,4,0,5,2,No,Yes,4,Yes
+EMP167,21,Female,Sales,Sales Manager,20000,0,0,4,4,Yes,No,4,Yes
+EMP344,33,Female,Sales,Business Development Executive,62300,9,2,3,3,No,No,3,No
+EMP135,25,Female,Marketing,Marketing Manager,43000,3,2,4,3,No,No,2,No
+EMP307,22,Male,HR,HR Executive,27200,1,0,4,4,No,No,3,No
+EMP336,23,Male,IT,Data Analyst,44200,2,1,2,4,No,No,5,No
+EMP244,37,Female,Sales,Business Development Executive,55200,8,6,4,4,Yes,No,3,No
+EMP055,40,Female,Finance,Finance Executive,51300,8,4,4,4,Yes,No,3,No
+EMP051,26,Female,Marketing,Marketing Executive,20000,2,1,3,3,No,No,5,No
+EMP175,35,Female,Finance,Finance Executive,74100,7,1,2,3,No,Yes,2,No
+EMP190,32,Male,Sales,Business Development Executive,42600,5,5,4,3,No,Yes,4,No
+EMP348,34,Male,IT,Data Analyst,45500,4,1,5,5,No,Yes,4,No
+EMP188,24,Female,HR,HR Executive,36800,0,0,3,3,No,Yes,3,No
+EMP170,32,Female,Finance,Financial Analyst,74600,6,6,5,3,No,No,3,No
+EMP059,32,Male,IT,System Analyst,60300,7,3,4,3,No,No,3,No
+EMP049,33,Male,HR,HR Executive,60800,9,5,4,1,No,Yes,3,No
+EMP236,26,Male,Operations,Operations Executive,27500,3,0,2,2,No,Yes,5,No
+EMP253,27,Female,Operations,Operations Manager,40200,3,1,5,4,No,Yes,4,No
+EMP022,38,Female,IT,Data Analyst,60900,6,1,4,5,No,No,3,No
+EMP314,34,Male,Marketing,Digital Marketing Analyst,45000,6,0,3,3,Yes,Yes,3,No
+EMP161,30,Male,Sales,Sales Manager,61800,5,5,3,2,No,No,4,No
+EMP277,35,Female,Operations,Process Analyst,67200,10,5,5,5,Yes,No,5,No
+EMP192,33,Male,Marketing,Marketing Manager,30300,6,0,3,3,No,No,3,No
+EMP294,29,Female,Sales,Business Development Executive,71900,4,0,3,2,No,Yes,3,Yes
+EMP258,26,Male,Finance,Financial Analyst,36400,5,5,1,3,No,No,2,No
+EMP309,34,Female,Operations,Operations Manager,53800,6,3,4,3,No,Yes,2,No
+EMP150,44,Male,Sales,Sales Executive,65400,11,8,3,3,Yes,No,4,No
+EMP131,32,Female,Sales,Sales Executive,42400,4,4,5,5,No,No,2,No
+EMP152,39,Male,Sales,Business Development Executive,71600,11,3,4,4,No,Yes,1,No
+EMP100,35,Male,IT,Software Engineer,50700,4,3,4,3,No,Yes,4,No
+EMP088,26,Male,Finance,Financial Analyst,42000,5,2,5,3,No,No,4,No
+EMP331,38,Male,Sales,Sales Executive,50900,6,2,3,5,Yes,No,3,No
+EMP215,27,Male,Operations,Operations Executive,54100,6,1,4,5,No,No,4,No
+EMP122,45,Male,Marketing,Marketing Manager,67500,13,7,3,4,No,No,1,No
+EMP350,35,Female,Finance,Finance Executive,45300,6,4,2,3,No,No,4,No
+EMP021,28,Female,Finance,Financial Analyst,39900,3,1,3,2,Yes,Yes,3,Yes
+EMP189,46,Male,HR,HR Executive,69100,13,2,5,5,No,Yes,4,No
+EMP072,28,Male,IT,Software Engineer,45900,5,2,4,4,No,No,5,No
+EMP107,47,Female,Sales,Sales Manager,78300,13,10,5,2,No,Yes,3,No
+EMP271,36,Female,Operations,Operations Manager,71400,10,4,2,1,No,No,4,No
+EMP349,26,Male,Sales,Business Development Executive,33100,3,1,2,2,Yes,No,4,No
+EMP103,47,Female,Sales,Sales Manager,74600,14,9,3,4,No,No,3,No

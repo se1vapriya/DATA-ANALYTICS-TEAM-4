@@ -1,0 +1,19 @@
+role_id,role_title,dept_id
+1,Accountant,1
+2,Business Development Executive,6
+3,Data Analyst,3
+4,Digital Marketing Analyst,4
+5,Finance Executive,1
+6,Financial Analyst,1
+7,HR Executive,2
+8,HR Manager,2
+9,Marketing Executive,4
+10,Marketing Manager,4
+11,Operations Executive,5
+12,Operations Manager,5
+13,Process Analyst,5
+14,Recruiter,2
+15,Sales Executive,6
+16,Sales Manager,6
+17,Software Engineer,3
+18,System Analyst,3
